@@ -39,3 +39,8 @@ Análise operacional de Call Center com indicadores de volume de chamados, SLA, 
 ## 👁️ Dashboard-Cirurgias-Oftalmologicas
 
 Análise completa da jornada de cirurgias oftalmológicas, contemplando solicitações, autorizações, agendamentos, reagendamentos, performance cirúrgica, indicadores financeiros e análise por convênio.
+
+
+## 🏥 [MedFlow Saúde](https://github.com/mmikaelmorales/MedFlow-Saude)
+
+Sistema completo de gestão para clínicas, com agenda, prontuário, financeiro, faturamento, CRM e painéis.
