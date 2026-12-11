@@ -44,3 +44,7 @@ Análise completa da jornada de cirurgias oftalmológicas, contemplando solicita
 ## 🏥 [Guiaris Saúde](https://github.com/mmikaelmorales/Guiaris-Saude)
 
 Sistema completo de gestão para clínicas, com agenda, prontuário, CRM com funis, financeiro, faturamento, ganhos e relatórios.
+
+## 🚗 [CouroCerto](https://github.com/mmikaelmorales/CouroCerto-SaaS)
+
+Sistema de orçamentos para tapeçarias automotivas, com prévia dos bancos, link de aprovação do cliente, agenda, estoque, revendas e painel do dono.
